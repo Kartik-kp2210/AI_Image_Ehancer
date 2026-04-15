@@ -1,22 +1,42 @@
-# EnlightenGAN - AI Image Enhancer using Deep Learning
+# 🌅 EnlightenGAN AI Image Enhancer
 
-EnlightenGAN is a deep learning project that enhances low-light or dark images automatically.  
-It improves brightness, contrast, and details while keeping images natural and realistic.
+A simple, fast, and powerful AI tool to brighten low-light images.
 
-## Features
-- Enhance low-light images instantly
-- Uses pre-trained deep learning models
-- Easy to run with Python & PyTorch
-- Supports high-resolution images
+---
 
-## How to Use
-1. Clone this repository:
-2. git clone https://github.com/ayush50-eng/EnlightenGAN-master---AI-Image-Enhancer-using-Deeplearnig.git
+## 🚀 Quick Setup & Run
 
-   2. Install dependencies:
-        pip install -r requirement.txt
+Follow these **3 steps** to get the AI Image Enhancer running on your PC:
 
-   3. Run:
-        python main.py --input_path "input_images/" --output_path "enhanced_images/"
+### 1. Download the Project
+Open your Terminal or Command Prompt and run:
+```bash
+git clone https://github.com/Kartik-kp2210/AI_Image_Ehancer.git
+cd AI_Image_Ehancer
+```
 
-   
+### 2. Install Requirements
+```bash
+pip install -r requirement.txt
+```
+
+### 3. Launch the App
+```bash
+python web_app.py
+```
+**Open your browser and visit:** [http://localhost:5000](http://localhost:5000)
+
+---
+
+## 📸 Example Results
+
+| Before (Dark) | After (AI Enhanced) |
+| :---: | :---: |
+| ![Original](./enhancement_comparison/01_Original.jpg) | ![Enhanced](./enhancement_comparison/01_EnlightenGAN.jpg) |
+
+---
+
+## 🛠️ Requirements
+*   Python 3.8 or higher
+*   Web Browser (Chrome, Edge, Firefox, etc.)
+*   Active Internet Connection (only for the first setup)
